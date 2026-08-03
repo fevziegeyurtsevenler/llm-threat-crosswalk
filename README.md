@@ -20,7 +20,9 @@ across all of these frameworks. Rather than invent one and present guesses as
 fact, every edge here carries a **relation type**:
 
 - `official` — a standards body itself publishes the link. In this repo that is
-  only the NIST AI RMF crosswalks (to ISO/IEC 42001, and to the EU AI Act).
+  only the NIST AI RMF crosswalks (to ISO/IEC 42001, and to the EU AI Act — the
+  latter maps the *then-proposed* Act and predates the final Regulation (EU)
+  2024/1689; see the note in the official-crosswalks table).
 - `interpretive` — this project drew the link by reading the two endpoints' own
   public definitions. The cited source proves the **target concept exists**, not
   that any authority asserts the pairing.
