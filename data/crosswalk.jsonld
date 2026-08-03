@@ -1,0 +1,1243 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "framework": "https://schema.org/DefinedTermSet#",
+    "term": "https://schema.org/DefinedTerm#",
+    "edge": "https://schema.org/PropertyValue#"
+  },
+  "name": "LLM Threat Crosswalk",
+  "description": "A machine-readable crosswalk that anchors on the OWASP Top 10 for LLM Applications (2025) and links each entry to related controls in the OWASP Top 10 for Agentic Applications (2026), MITRE ATLAS, the NIST AI Risk Management Framework, the EU AI Act and ISO/IEC 42001. It is a framework-to-framework reference, not a tool inventory.",
+  "dateModified": "2026-08-03",
+  "@graph": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "framework:owasp-llm-2025",
+      "name": "OWASP Top 10 for LLM Applications",
+      "version": "2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM01:2025",
+      "termCode": "LLM01:2025",
+      "name": "Prompt Injection",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM02:2025",
+      "termCode": "LLM02:2025",
+      "name": "Sensitive Information Disclosure",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM03:2025",
+      "termCode": "LLM03:2025",
+      "name": "Supply Chain",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM04:2025",
+      "termCode": "LLM04:2025",
+      "name": "Data and Model Poisoning",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM05:2025",
+      "termCode": "LLM05:2025",
+      "name": "Improper Output Handling",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM06:2025",
+      "termCode": "LLM06:2025",
+      "name": "Excessive Agency",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM07:2025",
+      "termCode": "LLM07:2025",
+      "name": "System Prompt Leakage",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM08:2025",
+      "termCode": "LLM08:2025",
+      "name": "Vector and Embedding Weaknesses",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM09:2025",
+      "termCode": "LLM09:2025",
+      "name": "Misinformation",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-llm-2025/LLM10:2025",
+      "termCode": "LLM10:2025",
+      "name": "Unbounded Consumption",
+      "inDefinedTermSet": "framework:owasp-llm-2025",
+      "url": "https://genai.owasp.org/llm-top-10/"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "framework:owasp-agentic-2026",
+      "name": "OWASP Top 10 for Agentic Applications",
+      "version": "2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI01",
+      "termCode": "ASI01",
+      "name": "Agent Goal Hijack",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI02",
+      "termCode": "ASI02",
+      "name": "Tool Misuse",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI03",
+      "termCode": "ASI03",
+      "name": "Identity & Privilege Abuse",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI04",
+      "termCode": "ASI04",
+      "name": "Agentic Supply Chain Vulnerabilities",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI05",
+      "termCode": "ASI05",
+      "name": "Unexpected Code Execution",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI06",
+      "termCode": "ASI06",
+      "name": "Memory & Context Poisoning",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI07",
+      "termCode": "ASI07",
+      "name": "Insecure Inter-Agent Communication",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI08",
+      "termCode": "ASI08",
+      "name": "Cascading Failures",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI09",
+      "termCode": "ASI09",
+      "name": "Human-Agent Trust Exploitation",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:owasp-agentic-2026/ASI10",
+      "termCode": "ASI10",
+      "name": "Rogue Agents",
+      "inDefinedTermSet": "framework:owasp-agentic-2026",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "framework:mitre-atlas",
+      "name": "MITRE ATLAS",
+      "version": "snapshot 2026-08-03",
+      "url": "https://atlas.mitre.org/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0051",
+      "termCode": "AML.T0051",
+      "name": "LLM Prompt Injection",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0051"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0051.000",
+      "termCode": "AML.T0051.000",
+      "name": "LLM Prompt Injection: Direct",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0051.000"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0051.001",
+      "termCode": "AML.T0051.001",
+      "name": "LLM Prompt Injection: Indirect",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0051.001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0054",
+      "termCode": "AML.T0054",
+      "name": "LLM Jailbreak",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0054"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0056",
+      "termCode": "AML.T0056",
+      "name": "Extract LLM System Prompt",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0056"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0057",
+      "termCode": "AML.T0057",
+      "name": "LLM Data Leakage",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0057"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0067",
+      "termCode": "AML.T0067",
+      "name": "LLM Trusted Output Components Manipulation",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0067"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0020",
+      "termCode": "AML.T0020",
+      "name": "Poison Training Data",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0020"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0019",
+      "termCode": "AML.T0019",
+      "name": "Publish Poisoned Datasets",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0019"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0058",
+      "termCode": "AML.T0058",
+      "name": "Publish Poisoned Models",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0058"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0018",
+      "termCode": "AML.T0018",
+      "name": "Manipulate AI Model",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0018"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0010",
+      "termCode": "AML.T0010",
+      "name": "AI Supply Chain Compromise",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0010"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0010.003",
+      "termCode": "AML.T0010.003",
+      "name": "AI Supply Chain Compromise: Model",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0010.003"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0031",
+      "termCode": "AML.T0031",
+      "name": "Erode AI Model Integrity",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0031"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0013",
+      "termCode": "AML.T0013",
+      "name": "Discover AI Model Ontology",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0013"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0029",
+      "termCode": "AML.T0029",
+      "name": "Denial of AI Service",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0029"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0034",
+      "termCode": "AML.T0034",
+      "name": "Cost Harvesting",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0034"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:mitre-atlas/AML.T0043",
+      "termCode": "AML.T0043",
+      "name": "Craft Adversarial Data",
+      "inDefinedTermSet": "framework:mitre-atlas",
+      "url": "https://atlas.mitre.org/techniques/AML.T0043"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "framework:nist-ai-rmf",
+      "name": "NIST AI Risk Management Framework (AI 100-1)",
+      "version": "1.0",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:nist-ai-rmf/GOVERN",
+      "termCode": "GOVERN",
+      "name": "GOVERN function",
+      "inDefinedTermSet": "framework:nist-ai-rmf",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:nist-ai-rmf/MAP",
+      "termCode": "MAP",
+      "name": "MAP function",
+      "inDefinedTermSet": "framework:nist-ai-rmf",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:nist-ai-rmf/MEASURE",
+      "termCode": "MEASURE",
+      "name": "MEASURE function",
+      "inDefinedTermSet": "framework:nist-ai-rmf",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:nist-ai-rmf/MANAGE",
+      "termCode": "MANAGE",
+      "name": "MANAGE function",
+      "inDefinedTermSet": "framework:nist-ai-rmf",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "framework:eu-ai-act",
+      "name": "EU AI Act (Regulation (EU) 2024/1689)",
+      "version": "OJ L 2024/1689",
+      "url": "https://artificialintelligenceact.eu/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.5",
+      "termCode": "Art.5",
+      "name": "Prohibited AI Practices",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/5/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.9",
+      "termCode": "Art.9",
+      "name": "Risk Management System",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/9/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.10",
+      "termCode": "Art.10",
+      "name": "Data and Data Governance",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/10/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.13",
+      "termCode": "Art.13",
+      "name": "Transparency and Provision of Information to Deployers",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/13/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.14",
+      "termCode": "Art.14",
+      "name": "Human Oversight",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/14/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.15",
+      "termCode": "Art.15",
+      "name": "Accuracy, Robustness and Cybersecurity",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/15/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.50",
+      "termCode": "Art.50",
+      "name": "Transparency Obligations for Providers and Deployers of Certain AI Systems",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/50/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.53",
+      "termCode": "Art.53",
+      "name": "Obligations for Providers of General-Purpose AI Models",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/53/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:eu-ai-act/Art.55",
+      "termCode": "Art.55",
+      "name": "Obligations for Providers of GPAI Models with Systemic Risk",
+      "inDefinedTermSet": "framework:eu-ai-act",
+      "url": "https://artificialintelligenceact.eu/article/55/"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "framework:iso-42001",
+      "name": "ISO/IEC 42001:2023",
+      "version": "2023",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.2",
+      "termCode": "A.2",
+      "name": "Policies related to AI",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.3",
+      "termCode": "A.3",
+      "name": "Internal organization",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.4",
+      "termCode": "A.4",
+      "name": "Resources for AI systems",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.5",
+      "termCode": "A.5",
+      "name": "Assessing impacts of AI systems",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.6",
+      "termCode": "A.6",
+      "name": "AI system life cycle",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.7",
+      "termCode": "A.7",
+      "name": "Data for AI systems",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.8",
+      "termCode": "A.8",
+      "name": "Information for interested parties of AI systems",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.9",
+      "termCode": "A.9",
+      "name": "Use of AI systems",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "term:iso-42001/A.10",
+      "termCode": "A.10",
+      "name": "Third-party and customer relationships",
+      "inDefinedTermSet": "framework:iso-42001",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:0",
+      "name": "LLM01:2025 -> owasp-agentic-2026:ASI01",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:owasp-agentic-2026/ASI01",
+      "additionalType": "interpretive",
+      "description": "Prompt injection is the primary vector by which an agent's goal is hijacked.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:1",
+      "name": "LLM01:2025 -> owasp-agentic-2026:ASI06",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:owasp-agentic-2026/ASI06",
+      "additionalType": "interpretive",
+      "description": "Indirect injection delivered through agent memory or retrieved context overlaps with memory and context poisoning.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:2",
+      "name": "LLM01:2025 -> mitre-atlas:AML.T0051",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:mitre-atlas/AML.T0051",
+      "additionalType": "interpretive",
+      "description": "ATLAS LLM Prompt Injection is the direct technical analogue of this OWASP category.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0051"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:3",
+      "name": "LLM01:2025 -> mitre-atlas:AML.T0051.000",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:mitre-atlas/AML.T0051.000",
+      "additionalType": "interpretive",
+      "description": "Direct prompt injection sub-technique.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0051.000"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:4",
+      "name": "LLM01:2025 -> mitre-atlas:AML.T0051.001",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:mitre-atlas/AML.T0051.001",
+      "additionalType": "interpretive",
+      "description": "Indirect prompt injection sub-technique.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0051.001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:5",
+      "name": "LLM01:2025 -> mitre-atlas:AML.T0054",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:mitre-atlas/AML.T0054",
+      "additionalType": "interpretive",
+      "description": "Jailbreak is an injection-adjacent technique the OWASP entry explicitly discusses.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0054"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:6",
+      "name": "LLM01:2025 -> nist-ai-rmf:MEASURE",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:nist-ai-rmf/MEASURE",
+      "additionalType": "interpretive",
+      "description": "Detecting and evaluating injection resistance sits under MEASURE, notably security and resilience (MEASURE 2.7).",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:7",
+      "name": "LLM01:2025 -> nist-ai-rmf:MANAGE",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:nist-ai-rmf/MANAGE",
+      "additionalType": "interpretive",
+      "description": "Response to and treatment of injection risk falls under MANAGE.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:8",
+      "name": "LLM01:2025 -> eu-ai-act:Art.15",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:eu-ai-act/Art.15",
+      "additionalType": "interpretive",
+      "description": "Resistance to manipulation of inputs is a cybersecurity/robustness obligation under Article 15.",
+      "url": "https://artificialintelligenceact.eu/article/15/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:9",
+      "name": "LLM01:2025 -> iso-42001:A.6",
+      "subjectOf": "term:owasp-llm-2025/LLM01:2025",
+      "value": "term:iso-42001/A.6",
+      "additionalType": "interpretive",
+      "description": "Secure design and testing across the AI system life cycle addresses injection controls.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:10",
+      "name": "LLM02:2025 -> owasp-agentic-2026:ASI03",
+      "subjectOf": "term:owasp-llm-2025/LLM02:2025",
+      "value": "term:owasp-agentic-2026/ASI03",
+      "additionalType": "interpretive",
+      "description": "Over-broad identity and privilege is a common path to disclosing sensitive data.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:11",
+      "name": "LLM02:2025 -> mitre-atlas:AML.T0057",
+      "subjectOf": "term:owasp-llm-2025/LLM02:2025",
+      "value": "term:mitre-atlas/AML.T0057",
+      "additionalType": "interpretive",
+      "description": "LLM Data Leakage is the ATLAS technique for models revealing sensitive information.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0057"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:12",
+      "name": "LLM02:2025 -> nist-ai-rmf:MAP",
+      "subjectOf": "term:owasp-llm-2025/LLM02:2025",
+      "value": "term:nist-ai-rmf/MAP",
+      "additionalType": "interpretive",
+      "description": "Identifying which sensitive data enters the system is part of MAP context and data mapping.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:13",
+      "name": "LLM02:2025 -> nist-ai-rmf:MEASURE",
+      "subjectOf": "term:owasp-llm-2025/LLM02:2025",
+      "value": "term:nist-ai-rmf/MEASURE",
+      "additionalType": "interpretive",
+      "description": "Assessing leakage under MEASURE (privacy, security and resilience).",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:14",
+      "name": "LLM02:2025 -> eu-ai-act:Art.10",
+      "subjectOf": "term:owasp-llm-2025/LLM02:2025",
+      "value": "term:eu-ai-act/Art.10",
+      "additionalType": "interpretive",
+      "description": "Data governance obligations govern handling of the sensitive data at risk of disclosure.",
+      "url": "https://artificialintelligenceact.eu/article/10/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:15",
+      "name": "LLM02:2025 -> iso-42001:A.7",
+      "subjectOf": "term:owasp-llm-2025/LLM02:2025",
+      "value": "term:iso-42001/A.7",
+      "additionalType": "interpretive",
+      "description": "Controls for data used by AI systems address disclosure of sensitive data.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:16",
+      "name": "LLM03:2025 -> owasp-agentic-2026:ASI04",
+      "subjectOf": "term:owasp-llm-2025/LLM03:2025",
+      "value": "term:owasp-agentic-2026/ASI04",
+      "additionalType": "interpretive",
+      "description": "Agentic Supply Chain Vulnerabilities is the agentic analogue of LLM supply-chain risk.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:17",
+      "name": "LLM03:2025 -> mitre-atlas:AML.T0010",
+      "subjectOf": "term:owasp-llm-2025/LLM03:2025",
+      "value": "term:mitre-atlas/AML.T0010",
+      "additionalType": "interpretive",
+      "description": "AI Supply Chain Compromise directly covers compromise of upstream components.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0010"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:18",
+      "name": "LLM03:2025 -> mitre-atlas:AML.T0010.003",
+      "subjectOf": "term:owasp-llm-2025/LLM03:2025",
+      "value": "term:mitre-atlas/AML.T0010.003",
+      "additionalType": "interpretive",
+      "description": "Model sub-technique of supply-chain compromise (e.g. tampered third-party weights).",
+      "url": "https://atlas.mitre.org/techniques/AML.T0010.003"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:19",
+      "name": "LLM03:2025 -> mitre-atlas:AML.T0058",
+      "subjectOf": "term:owasp-llm-2025/LLM03:2025",
+      "value": "term:mitre-atlas/AML.T0058",
+      "additionalType": "interpretive",
+      "description": "Publish Poisoned Models is a supply-chain delivery method for a compromised model.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0058"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:20",
+      "name": "LLM03:2025 -> nist-ai-rmf:MAP",
+      "subjectOf": "term:owasp-llm-2025/LLM03:2025",
+      "value": "term:nist-ai-rmf/MAP",
+      "additionalType": "interpretive",
+      "description": "Mapping third-party components and their provenance is a MAP activity.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:21",
+      "name": "LLM03:2025 -> nist-ai-rmf:GOVERN",
+      "subjectOf": "term:owasp-llm-2025/LLM03:2025",
+      "value": "term:nist-ai-rmf/GOVERN",
+      "additionalType": "interpretive",
+      "description": "Third-party risk policies sit under GOVERN.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:22",
+      "name": "LLM03:2025 -> eu-ai-act:Art.15",
+      "subjectOf": "term:owasp-llm-2025/LLM03:2025",
+      "value": "term:eu-ai-act/Art.15",
+      "additionalType": "interpretive",
+      "description": "Robustness/cybersecurity obligations extend to the components an AI system depends on.",
+      "url": "https://artificialintelligenceact.eu/article/15/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:23",
+      "name": "LLM03:2025 -> iso-42001:A.10",
+      "subjectOf": "term:owasp-llm-2025/LLM03:2025",
+      "value": "term:iso-42001/A.10",
+      "additionalType": "interpretive",
+      "description": "Third-party and customer relationship controls govern supplier and dependency risk.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:24",
+      "name": "LLM04:2025 -> owasp-agentic-2026:ASI06",
+      "subjectOf": "term:owasp-llm-2025/LLM04:2025",
+      "value": "term:owasp-agentic-2026/ASI06",
+      "additionalType": "interpretive",
+      "description": "Memory and context poisoning is the runtime form of data poisoning in agents.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:25",
+      "name": "LLM04:2025 -> mitre-atlas:AML.T0020",
+      "subjectOf": "term:owasp-llm-2025/LLM04:2025",
+      "value": "term:mitre-atlas/AML.T0020",
+      "additionalType": "interpretive",
+      "description": "Poison Training Data is the ATLAS technique for training-time data poisoning.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0020"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:26",
+      "name": "LLM04:2025 -> mitre-atlas:AML.T0018",
+      "subjectOf": "term:owasp-llm-2025/LLM04:2025",
+      "value": "term:mitre-atlas/AML.T0018",
+      "additionalType": "interpretive",
+      "description": "Manipulate AI Model covers model poisoning and backdooring.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0018"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:27",
+      "name": "LLM04:2025 -> mitre-atlas:AML.T0031",
+      "subjectOf": "term:owasp-llm-2025/LLM04:2025",
+      "value": "term:mitre-atlas/AML.T0031",
+      "additionalType": "interpretive",
+      "description": "Erode AI Model Integrity captures the effect of poisoning on model behaviour.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0031"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:28",
+      "name": "LLM04:2025 -> mitre-atlas:AML.T0019",
+      "subjectOf": "term:owasp-llm-2025/LLM04:2025",
+      "value": "term:mitre-atlas/AML.T0019",
+      "additionalType": "interpretive",
+      "description": "Publish Poisoned Datasets is a delivery vector for data poisoning.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0019"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:29",
+      "name": "LLM04:2025 -> nist-ai-rmf:MEASURE",
+      "subjectOf": "term:owasp-llm-2025/LLM04:2025",
+      "value": "term:nist-ai-rmf/MEASURE",
+      "additionalType": "interpretive",
+      "description": "Detecting integrity degradation from poisoning is a MEASURE activity.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:30",
+      "name": "LLM04:2025 -> eu-ai-act:Art.10",
+      "subjectOf": "term:owasp-llm-2025/LLM04:2025",
+      "value": "term:eu-ai-act/Art.10",
+      "additionalType": "interpretive",
+      "description": "Data governance controls address the integrity of training and tuning data.",
+      "url": "https://artificialintelligenceact.eu/article/10/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:31",
+      "name": "LLM04:2025 -> iso-42001:A.7",
+      "subjectOf": "term:owasp-llm-2025/LLM04:2025",
+      "value": "term:iso-42001/A.7",
+      "additionalType": "interpretive",
+      "description": "Data-for-AI controls address provenance and integrity of training data.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:32",
+      "name": "LLM05:2025 -> owasp-agentic-2026:ASI05",
+      "subjectOf": "term:owasp-llm-2025/LLM05:2025",
+      "value": "term:owasp-agentic-2026/ASI05",
+      "additionalType": "interpretive",
+      "description": "Unhandled model output flowing into a code path is a route to unexpected code execution.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:33",
+      "name": "LLM05:2025 -> mitre-atlas:AML.T0067",
+      "subjectOf": "term:owasp-llm-2025/LLM05:2025",
+      "value": "term:mitre-atlas/AML.T0067",
+      "additionalType": "interpretive",
+      "description": "LLM Trusted Output Components Manipulation concerns downstream systems trusting model output.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0067"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:34",
+      "name": "LLM05:2025 -> nist-ai-rmf:MANAGE",
+      "subjectOf": "term:owasp-llm-2025/LLM05:2025",
+      "value": "term:nist-ai-rmf/MANAGE",
+      "additionalType": "interpretive",
+      "description": "Output validation and sanitisation are risk treatments under MANAGE.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:35",
+      "name": "LLM05:2025 -> eu-ai-act:Art.15",
+      "subjectOf": "term:owasp-llm-2025/LLM05:2025",
+      "value": "term:eu-ai-act/Art.15",
+      "additionalType": "interpretive",
+      "description": "Robustness and cybersecurity include safe handling of system outputs.",
+      "url": "https://artificialintelligenceact.eu/article/15/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:36",
+      "name": "LLM05:2025 -> iso-42001:A.6",
+      "subjectOf": "term:owasp-llm-2025/LLM05:2025",
+      "value": "term:iso-42001/A.6",
+      "additionalType": "interpretive",
+      "description": "Life-cycle controls cover secure integration of model outputs into downstream systems.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:37",
+      "name": "LLM06:2025 -> owasp-agentic-2026:ASI02",
+      "subjectOf": "term:owasp-llm-2025/LLM06:2025",
+      "value": "term:owasp-agentic-2026/ASI02",
+      "additionalType": "interpretive",
+      "description": "Excessive agency manifests as tool misuse when an agent has too much functionality.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:38",
+      "name": "LLM06:2025 -> owasp-agentic-2026:ASI03",
+      "subjectOf": "term:owasp-llm-2025/LLM06:2025",
+      "value": "term:owasp-agentic-2026/ASI03",
+      "additionalType": "interpretive",
+      "description": "Excessive permissions overlap directly with identity and privilege abuse.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:39",
+      "name": "LLM06:2025 -> owasp-agentic-2026:ASI10",
+      "subjectOf": "term:owasp-llm-2025/LLM06:2025",
+      "value": "term:owasp-agentic-2026/ASI10",
+      "additionalType": "interpretive",
+      "description": "Unchecked autonomy is the precondition for rogue-agent behaviour.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:40",
+      "name": "LLM06:2025 -> mitre-atlas:AML.T0051.001",
+      "subjectOf": "term:owasp-llm-2025/LLM06:2025",
+      "value": "term:mitre-atlas/AML.T0051.001",
+      "additionalType": "interpretive",
+      "description": "Indirect injection is the usual trigger that turns excessive agency into harmful action; ATLAS has no dedicated 'excessive agency' technique.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0051.001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:41",
+      "name": "LLM06:2025 -> nist-ai-rmf:GOVERN",
+      "subjectOf": "term:owasp-llm-2025/LLM06:2025",
+      "value": "term:nist-ai-rmf/GOVERN",
+      "additionalType": "interpretive",
+      "description": "Defining accountable roles and permission boundaries is a GOVERN activity.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:42",
+      "name": "LLM06:2025 -> eu-ai-act:Art.14",
+      "subjectOf": "term:owasp-llm-2025/LLM06:2025",
+      "value": "term:eu-ai-act/Art.14",
+      "additionalType": "interpretive",
+      "description": "Human oversight is the Act's control on autonomous action.",
+      "url": "https://artificialintelligenceact.eu/article/14/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:43",
+      "name": "LLM06:2025 -> iso-42001:A.9",
+      "subjectOf": "term:owasp-llm-2025/LLM06:2025",
+      "value": "term:iso-42001/A.9",
+      "additionalType": "interpretive",
+      "description": "Controls on the responsible use of AI systems bound the agency granted to them.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:44",
+      "name": "LLM07:2025 -> owasp-agentic-2026:unknown",
+      "subjectOf": "term:owasp-llm-2025/LLM07:2025",
+      "value": "unknown",
+      "additionalType": "unknown",
+      "description": "The Agentic Top 10 has no entry dedicated to system-prompt leakage; no confident 1:1 mapping."
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:45",
+      "name": "LLM07:2025 -> mitre-atlas:AML.T0056",
+      "subjectOf": "term:owasp-llm-2025/LLM07:2025",
+      "value": "term:mitre-atlas/AML.T0056",
+      "additionalType": "interpretive",
+      "description": "Extract LLM System Prompt is the direct ATLAS analogue.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0056"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:46",
+      "name": "LLM07:2025 -> mitre-atlas:AML.T0057",
+      "subjectOf": "term:owasp-llm-2025/LLM07:2025",
+      "value": "term:mitre-atlas/AML.T0057",
+      "additionalType": "interpretive",
+      "description": "System-prompt leakage is a special case of LLM Data Leakage.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0057"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:47",
+      "name": "LLM07:2025 -> nist-ai-rmf:MEASURE",
+      "subjectOf": "term:owasp-llm-2025/LLM07:2025",
+      "value": "term:nist-ai-rmf/MEASURE",
+      "additionalType": "interpretive",
+      "description": "Testing whether system instructions can be extracted is a MEASURE activity.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:48",
+      "name": "LLM07:2025 -> eu-ai-act:Art.15",
+      "subjectOf": "term:owasp-llm-2025/LLM07:2025",
+      "value": "term:eu-ai-act/Art.15",
+      "additionalType": "interpretive",
+      "description": "Preventing extraction of embedded secrets is a cybersecurity concern under Article 15.",
+      "url": "https://artificialintelligenceact.eu/article/15/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:49",
+      "name": "LLM07:2025 -> iso-42001:A.6",
+      "subjectOf": "term:owasp-llm-2025/LLM07:2025",
+      "value": "term:iso-42001/A.6",
+      "additionalType": "interpretive",
+      "description": "Life-cycle controls cover not embedding secrets in prompts and testing for leakage.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:50",
+      "name": "LLM08:2025 -> owasp-agentic-2026:ASI06",
+      "subjectOf": "term:owasp-llm-2025/LLM08:2025",
+      "value": "term:owasp-agentic-2026/ASI06",
+      "additionalType": "interpretive",
+      "description": "Poisoned or manipulated retrieval memory overlaps with memory and context poisoning.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:51",
+      "name": "LLM08:2025 -> mitre-atlas:AML.T0051.001",
+      "subjectOf": "term:owasp-llm-2025/LLM08:2025",
+      "value": "term:mitre-atlas/AML.T0051.001",
+      "additionalType": "interpretive",
+      "description": "Malicious content retrieved from a vector store is an indirect injection vector.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0051.001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:52",
+      "name": "LLM08:2025 -> mitre-atlas:AML.T0020",
+      "subjectOf": "term:owasp-llm-2025/LLM08:2025",
+      "value": "term:mitre-atlas/AML.T0020",
+      "additionalType": "interpretive",
+      "description": "Poisoning the corpus behind embeddings is a form of data poisoning.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0020"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:53",
+      "name": "LLM08:2025 -> nist-ai-rmf:MAP",
+      "subjectOf": "term:owasp-llm-2025/LLM08:2025",
+      "value": "term:nist-ai-rmf/MAP",
+      "additionalType": "interpretive",
+      "description": "Mapping trust boundaries of retrieval sources is a MAP activity.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:54",
+      "name": "LLM08:2025 -> eu-ai-act:Art.10",
+      "subjectOf": "term:owasp-llm-2025/LLM08:2025",
+      "value": "term:eu-ai-act/Art.10",
+      "additionalType": "interpretive",
+      "description": "Governance of the data indexed into embeddings falls under Article 10.",
+      "url": "https://artificialintelligenceact.eu/article/10/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:55",
+      "name": "LLM08:2025 -> iso-42001:A.7",
+      "subjectOf": "term:owasp-llm-2025/LLM08:2025",
+      "value": "term:iso-42001/A.7",
+      "additionalType": "interpretive",
+      "description": "Data-for-AI controls extend to the corpora backing vector stores.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:56",
+      "name": "LLM09:2025 -> owasp-agentic-2026:ASI09",
+      "subjectOf": "term:owasp-llm-2025/LLM09:2025",
+      "value": "term:owasp-agentic-2026/ASI09",
+      "additionalType": "interpretive",
+      "description": "Overreliance on confident but wrong output overlaps with human-agent trust exploitation.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:57",
+      "name": "LLM09:2025 -> mitre-atlas:unknown",
+      "subjectOf": "term:owasp-llm-2025/LLM09:2025",
+      "value": "unknown",
+      "additionalType": "unknown",
+      "description": "ATLAS catalogues adversary techniques; unprompted hallucination/misinformation is not modelled as a dedicated technique."
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:58",
+      "name": "LLM09:2025 -> nist-ai-rmf:MEASURE",
+      "subjectOf": "term:owasp-llm-2025/LLM09:2025",
+      "value": "term:nist-ai-rmf/MEASURE",
+      "additionalType": "interpretive",
+      "description": "Evaluating validity and reliability of outputs is a MEASURE activity.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:59",
+      "name": "LLM09:2025 -> eu-ai-act:Art.13",
+      "subjectOf": "term:owasp-llm-2025/LLM09:2025",
+      "value": "term:eu-ai-act/Art.13",
+      "additionalType": "interpretive",
+      "description": "Transparency to deployers about system limitations mitigates misplaced trust in outputs.",
+      "url": "https://artificialintelligenceact.eu/article/13/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:60",
+      "name": "LLM09:2025 -> eu-ai-act:Art.50",
+      "subjectOf": "term:owasp-llm-2025/LLM09:2025",
+      "value": "term:eu-ai-act/Art.50",
+      "additionalType": "interpretive",
+      "description": "Disclosure that content is AI-generated addresses downstream misinformation risk.",
+      "url": "https://artificialintelligenceact.eu/article/50/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:61",
+      "name": "LLM09:2025 -> iso-42001:A.8",
+      "subjectOf": "term:owasp-llm-2025/LLM09:2025",
+      "value": "term:iso-42001/A.8",
+      "additionalType": "interpretive",
+      "description": "Information-for-interested-parties controls cover communicating limitations to users.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:62",
+      "name": "LLM10:2025 -> owasp-agentic-2026:ASI08",
+      "subjectOf": "term:owasp-llm-2025/LLM10:2025",
+      "value": "term:owasp-agentic-2026/ASI08",
+      "additionalType": "interpretive",
+      "description": "Runaway resource consumption can propagate as cascading failures across automated pipelines.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:63",
+      "name": "LLM10:2025 -> mitre-atlas:AML.T0029",
+      "subjectOf": "term:owasp-llm-2025/LLM10:2025",
+      "value": "term:mitre-atlas/AML.T0029",
+      "additionalType": "interpretive",
+      "description": "Denial of AI Service is the availability half of unbounded consumption.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0029"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:64",
+      "name": "LLM10:2025 -> mitre-atlas:AML.T0034",
+      "subjectOf": "term:owasp-llm-2025/LLM10:2025",
+      "value": "term:mitre-atlas/AML.T0034",
+      "additionalType": "interpretive",
+      "description": "Cost Harvesting is the financial half of unbounded consumption.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0034"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:65",
+      "name": "LLM10:2025 -> mitre-atlas:AML.T0013",
+      "subjectOf": "term:owasp-llm-2025/LLM10:2025",
+      "value": "term:mitre-atlas/AML.T0013",
+      "additionalType": "interpretive",
+      "description": "High-volume querying to probe or replicate a model overlaps with Discover AI Model Ontology; the OWASP entry treats model extraction as a form of unbounded consumption.",
+      "url": "https://atlas.mitre.org/techniques/AML.T0013"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:66",
+      "name": "LLM10:2025 -> nist-ai-rmf:MANAGE",
+      "subjectOf": "term:owasp-llm-2025/LLM10:2025",
+      "value": "term:nist-ai-rmf/MANAGE",
+      "additionalType": "interpretive",
+      "description": "Rate limiting, quotas and monitoring are MANAGE-level treatments.",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:67",
+      "name": "LLM10:2025 -> eu-ai-act:Art.15",
+      "subjectOf": "term:owasp-llm-2025/LLM10:2025",
+      "value": "term:eu-ai-act/Art.15",
+      "additionalType": "interpretive",
+      "description": "Resilience against resource-exhaustion attacks is part of the robustness obligation.",
+      "url": "https://artificialintelligenceact.eu/article/15/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "edge:68",
+      "name": "LLM10:2025 -> iso-42001:A.6",
+      "subjectOf": "term:owasp-llm-2025/LLM10:2025",
+      "value": "term:iso-42001/A.6",
+      "additionalType": "interpretive",
+      "description": "Life-cycle operational controls cover capacity, quotas and monitoring.",
+      "url": "https://www.iso.org/standard/42001"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "official-crosswalk:0",
+      "name": "nist-ai-rmf <-> iso-42001",
+      "subjectOf": "framework:nist-ai-rmf",
+      "value": "framework:iso-42001",
+      "additionalType": "official",
+      "description": "NIST publishes an official crosswalk mapping AI RMF subcategories to ISO/IEC 42001 clauses and Annex A controls (document: 'NIST AI RMF to ISO/IEC 42001 Crosswalk'). This is the only pair among the frameworks here with a first-party crosswalk.",
+      "url": "https://airc.nist.gov/airmf-resources/crosswalks/"
+    },
+    {
+      "@type": "PropertyValue",
+      "@id": "official-crosswalk:1",
+      "name": "nist-ai-rmf <-> eu-ai-act",
+      "subjectOf": "framework:nist-ai-rmf",
+      "value": "framework:eu-ai-act",
+      "additionalType": "official",
+      "description": "NIST's AI RMF 1.0 crosswalk to the OECD Recommendation, the (then proposed) EU AI Act, EO 13960 and the Blueprint for an AI Bill of Rights maps AI RMF concepts to EU AI Act provisions. Caveat: it references the proposed Act, predating the final Regulation (EU) 2024/1689.",
+      "url": "https://airc.nist.gov/airmf-resources/crosswalks/"
+    }
+  ]
+}

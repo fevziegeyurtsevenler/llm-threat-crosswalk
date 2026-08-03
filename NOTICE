@@ -1,0 +1,26 @@
+llm-threat-crosswalk
+Copyright 2026 Fevzi Ege Yurtsevenler
+
+This product includes software developed by Fevzi Ege Yurtsevenler.
+
+The code in this repository (build.py, tests/) is licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+The data in data/ is licensed under Creative Commons Attribution 4.0
+International (CC-BY-4.0) (see LICENSE-DATA).
+
+Framework names, identifiers and category titles referenced in the data belong
+to their respective publishers and are used for identification and
+interoperability:
+
+  - OWASP Top 10 for LLM Applications and OWASP Top 10 for Agentic Applications
+    are projects of the OWASP GenAI Security Project.
+  - MITRE ATLAS is a trademark of The MITRE Corporation. Technique identifiers
+    were verified against MITRE's canonical atlas-data repository.
+  - The NIST AI Risk Management Framework and its crosswalks are publications of
+    the U.S. National Institute of Standards and Technology.
+  - The EU AI Act is Regulation (EU) 2024/1689 of the European Parliament and of
+    the Council.
+  - ISO/IEC 42001:2023 is published by ISO and IEC.
+
+No endorsement by any of these organizations is implied.

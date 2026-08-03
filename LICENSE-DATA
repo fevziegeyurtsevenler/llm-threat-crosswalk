@@ -1,0 +1,29 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The dataset in the data/ directory of this repository -- crosswalk.json and the
+artifacts generated from it (crosswalk.csv, crosswalk.jsonld, crosswalk.yaml) --
+is licensed under the Creative Commons Attribution 4.0 International License.
+
+You are free to:
+  - Share  -- copy and redistribute the material in any medium or format
+  - Adapt  -- remix, transform, and build upon the material for any purpose,
+              even commercially
+
+Under the following terms:
+  - Attribution -- You must give appropriate credit to
+    "Fevzi Ege Yurtsevenler, llm-threat-crosswalk", provide a link to the
+    license, and indicate if changes were made. You may do so in any reasonable
+    manner, but not in any way that suggests the licensor endorses you or your
+    use.
+
+No additional restrictions -- You may not apply legal terms or technological
+measures that legally restrict others from doing anything the license permits.
+
+The full license text is available at:
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Note: Framework names, identifiers, and category titles referenced within the
+data are the property of their respective publishers (OWASP, MITRE, NIST, the
+European Union, ISO/IEC) and are used for identification and interoperability.
+The CC-BY-4.0 license applies to this project's crosswalk mappings and
+compilation, not to the underlying frameworks.
