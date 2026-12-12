@@ -239,3 +239,7 @@ and [redteam-coverage-matrix](https://github.com/fevziegeyurtsevenler/redteam-co
 
 Contributions that add or correct a mapping must include a citable public source
 and the correct relation type; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## Citation
+
+To cite this work, use [CITATION.cff](CITATION.cff). Published by [AltaySec](https://altaysec.com.tr).
